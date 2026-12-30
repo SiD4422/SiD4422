@@ -66,6 +66,12 @@
 
 ## 🚀 Featured Projects
 
+### 🔌 [GateMeld — Browser Digital Logic Simulator & K-Map Lab](https://gatemeld.com/) — JavaScript + Canvas [![Live](https://img.shields.io/badge/Live-16A34A?style=flat-square)](https://gatemeld.com/)
+Zero-login browser & offline PWA digital logic simulator (`gatemeld.com`) with Custom ICs, 4/8/16-bit buses, K-Map minimizer, Boolean truth-table solver, 30 interactive challenges, waveform analyzer, and Verilog/VHDL/C++ export.
+
+### ⚡ [NodeSim — Online SPICE Circuit Simulator](https://www.nodesimapp.com/) — React + TypeScript + ngspice WASM [![Live](https://img.shields.io/badge/Live-00C851?style=flat-square)](https://www.nodesimapp.com/)
+Full-featured browser SPICE simulator powered by compiled `@o.z/ngspice-wasm` with 277 verified models, PTM 45nm/180nm CMOS, `.tran`/`.ac`/`.dc`/`.noise`/`.step` sweeps, LTspice `.asc` import, and AI debugger.
+
 ### ⚡ [Smart Energy Intelligence Platform](https://github.com/SiD4422) — ESP32 + PZEM-004T + IoT
 Real-time AC power monitoring — voltage, current, power factor, energy. Processes **10,000+ data points/session** at **0.02% margin of error**.
 
